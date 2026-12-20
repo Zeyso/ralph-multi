@@ -3,6 +3,6 @@
   <Profile>
     An agent-agnostic autonomous AI agent loop packaging Amp, Claude Code, and Google Antigravity CLIs. Ralph repeatedly executes AI coding tools to implement user stories from a mounted prd.json with multi-account rotation, failover, and a live web dashboard.
   </Profile>
-  <Icon>https://antigravity.google/favicon.ico</Icon>
+  <Icon>https://raw.githubusercontent.com/Zeyso/ralph-multi/main/images/shared-favicon-icon.ico</Icon>
   <WebPage>https://github.com/Zeyso/ralph-multi</WebPage>
 </CommunityApplications>
